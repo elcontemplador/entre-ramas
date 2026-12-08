@@ -4,7 +4,7 @@ Un regalo de Navidad para salir a reconocer aves de la península ibérica. Se j
 
 ## Jugar
 
-Elige entre cuatro paisajes, una salida de siete o diez encuentros, y fotos con voces o una partida silenciosa. Los aciertos valen 5, 3 o 1 punto según las pistas utilizadas. El cuaderno de campo recuerda las especies encontradas en este navegador. Al terminar, el enlace de reto permite a otras personas repetir las mismas preguntas en el mismo orden y llevar su propio tanteo.
+Elige entre cuatro paisajes, una salida de siete o diez encuentros, y fotos con voces o una partida silenciosa. Los aciertos valen 5, 3 o 1 punto según las pistas utilizadas. Cada paseo se guarda por separado en este navegador y se puede retomar desde la portada. El cuaderno de campo reúne las especies encontradas en todos los paseos. Al terminar, el enlace de reto permite a otras personas repetir las mismas preguntas en el mismo orden y llevar su propio tanteo.
 
 En **Mi cuaderno** se pueden guardar los archivos para jugar sin cobertura. La descarga necesita conexión y se conserva en ese navegador mientras el dispositivo mantenga los datos del sitio.
 

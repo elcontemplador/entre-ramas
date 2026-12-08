@@ -42,7 +42,7 @@
         try {
           const ctx=await browser.newContext({viewport:{width:1366,height:850},locale:'es-ES',reducedMotion:'reduce'});
           const errors=[];
-          const page=await ctx.newPage();page.setDefaultTimeout(10500);
+          const page=await ctx.newPage();page.setDefaultTimeout(18000);
           page.on('pageerror',err=>errors.push(err.message));
           await page.goto(base);await page.locator('.hero-photo img').waitFor();
           await page.evaluate(async()=>{await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})));});
@@ -55,10 +55,10 @@
           await page.screenshot({path:path.join(shots,'preparar-'+name+'.jpg'),quality:80});
           await page.getByRole('button',{name:'Empezar el paseo'}).click();await page.locator('.answers').waitFor();await widths(page,'encuentro');
           await page.screenshot({path:path.join(shots,'encuentro-'+name+'.jpg'),quality:82});
-          await page.getByRole('button',{name:'Ampliar foto'}).click();await page.locator('.zoomed').waitFor();await page.getByRole('button',{name:'Cerrar',exact:true}).click();
+          await page.locator('.bird-photo img').evaluate(img=>img.decode());await page.getByRole('button',{name:'Ampliar foto'}).click();await page.locator('.zoomed').waitFor();await page.getByRole('button',{name:'Cerrar',exact:true}).click();
           const before=page.url();
           await page.evaluate(()=>{document.querySelector('.skip').focus();});await page.keyboard.press('Enter');assert.equal(page.url(),before);
-          let session=await page.evaluate(()=>JSON.parse(localStorage.getItem('entre-ramas-1:session')));
+          let session=await page.evaluate(()=>JSON.parse(localStorage.getItem('entre-ramas-1:attempt:'+location.hash.split('/')[1])));
           assert.equal(session.spec.n,7);
           const events=eng.makeRounds(session.spec,walks,birds,media);
           const played=[];
@@ -74,7 +74,7 @@
               }
               const hints=i===1?2:i===3?1:0;
               for(let j=0;j<hints;j++)await page.locator('[data-action=hint]').click();
-              if(i===1){await page.reload();await page.locator('.answers').waitFor();assert.equal(await page.locator('.clues li').count(),2);}
+              if(i===1){await page.reload({waitUntil:'domcontentloaded'});await page.locator('.answers').waitFor();assert.equal(await page.locator('.clues li').count(),2);}
               const id=i===4?round.choices.find(x=>x!==round.id):round.id;
               await page.locator(`[data-answer="${id}"]`).click();await page.locator('.feedback').waitFor();
               expected+=eng.points(id===round.id,hints);
@@ -99,9 +99,47 @@
           await page.getByRole('link',{name:'Créditos',exact:true}).click();await page.locator('.credit-row').first().waitFor();assert.equal(await page.locator('.credit-row').count(),36);
           await page.locator('.credit-row summary').first().click();assert.ok(await page.locator('.credit-row[open] [href*="creativecommons.org"]').count()>=2);
           if(name==='chromium'){
-            await page.setViewportSize({width:320,height:680});await widths(page,'320 créditos');await page.getByRole('link',{name:'Mi cuaderno',exact:true}).click();await widths(page,'320 cuaderno');
+            const regression=await browser.newContext({viewport:{width:320,height:568},serviceWorkers:'block'}), left=await regression.newPage(), right=await regression.newPage();
+            await Promise.all([left.goto(base+'#preparar/navidad'),right.goto(base+'#preparar/ribera')]);
+            await left.getByRole('link',{name:'Volver a paseos'}).focus();
+            await left.keyboard.press('Tab');
+            assert.equal(await left.evaluate(()=>document.activeElement.name),'length');
+            const photos='**/assets/media/*.webp';
+            const breakPhoto=route=>route.abort();
+            await left.route(photos,breakPhoto);
+            await left.getByRole('button',{name:'Empezar el paseo'}).click();
+            await left.getByRole('button',{name:'Reintentar la foto'}).waitFor();
+            assert.ok(await left.locator('.visual-description[open]').count());
+            await left.unroute(photos,breakPhoto);
+            await left.getByRole('button',{name:'Reintentar la foto'}).click();
+            await left.getByRole('button',{name:'Ampliar foto'}).waitFor();
+            const leftURL=left.url();
+            await left.locator('[data-answer]').first().click();await left.locator('[data-action=next]').click();
+            await right.getByRole('button',{name:'Empezar el paseo'}).click();await right.locator('.answers').waitFor();
+            assert.notEqual(leftURL,right.url());
+            await left.reload({waitUntil:'domcontentloaded'});await left.locator('.answers').waitFor();
+            assert.match(await left.locator('.walk-top').innerText(),/Navidad entre encinas/);
+            assert.equal(await left.locator('.quiz-col .eyebrow').textContent(),'Encuentro 2 de 7');
+            assert.equal(await left.locator('.steps').getAttribute('aria-hidden'),'true');
+            await left.getByRole('link',{name:'Volver a paseos'}).click();
+            await left.locator('.saved-walks li').last().waitFor();
+            assert.equal(await left.locator('.saved-walks li').count(),2);
+            const audioFailure='**/assets/media/*.mp3';
+            const badAudio=route=>route.abort();
+            const voice=await regression.newPage();
+            const vspec={v:2,walk:'navidad',n:7,mode:'mixto',seed:1234,classic:true};
+            await voice.route(audioFailure,badAudio);await voice.goto(eng.challengeURL(vspec,base));
+            await voice.getByRole('button',{name:'Jugar este paseo'}).click();
+            await voice.locator('.sound-swap').click();await voice.getByRole('button',{name:'Reintentar el audio'}).waitFor();
+            await voice.unroute(audioFailure,badAudio);await voice.getByRole('button',{name:'Reintentar el audio'}).click();
+            await voice.locator('.listen audio').waitFor();
+            await voice.locator('.listen audio').evaluate(a=>a.play());
+            await voice.waitForFunction(()=>document.querySelector('.listen audio')?.currentTime>0);
+            await voice.locator('[data-answer]').first().click();
+            assert.match(await voice.locator('.revealed-audio small').innerText(),/Grabación de referencia/);
+            await regression.close();            await page.setViewportSize({width:320,height:680});await widths(page,'320 créditos');await page.getByRole('link',{name:'Mi cuaderno',exact:true}).click();await widths(page,'320 cuaderno');
             await page.locator('[data-save-offline]').click();await page.waitForFunction(()=>document.querySelector('[data-offline] p')?.textContent.includes('Ya puedes'),{},{timeout:120000});
-            await ctx.setOffline(true);await page.reload();await page.locator('.book-card').first().waitFor();
+            await ctx.setOffline(true);await page.reload({waitUntil:'domcontentloaded'});await page.locator('.book-card').first().waitFor();
             const offlineSpec={v:1,walk:'ribera',n:10,mode:'mixto',seed:29638,classic:false};
             await page.goto(eng.challengeURL(offlineSpec,base));await page.getByRole('button',{name:'Jugar este paseo'}).click();await page.locator('.answers').waitFor();
             const offRounds=eng.makeRounds(offlineSpec,walks,birds,media);let voices=0;

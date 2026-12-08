@@ -1,9 +1,11 @@
-const revision = '2026-12-08.1';
+const revision = '2026-12-08.2';
 const base = new URL('./', self.location);
 const prefix = 'entre-ramas:' + base.pathname + ':';
-const shellCache=prefix+revision+':app', mediaCache=prefix+revision+':media';
+const shellCache=prefix+revision+':app';
+// La descarga de fotos y voces se conserva mientras su catálogo no cambie.
+const mediaCache=prefix+'2026-12-08.1:media';
 const marker=new URL('__paseos_guardados__',base).href;
-const shell=['./','./index.html','./styles.css','./app.mjs','./views.mjs','./engine.mjs','./offline.mjs','./assets/cover.webp','./assets/icon.png','./data/birds.json','./data/media.json','./data/aspects.json','./data/walks.json','./data/cover.json'].map(p=>new URL(p,base).href);
+const shell=['./','./index.html','./styles.css','./app.mjs','./views.mjs','./engine.mjs','./journal.mjs','./offline.mjs','./assets/cover.webp','./assets/icon.png','./data/birds.json','./data/media.json','./data/aspects.json','./data/walks.json','./data/cover.json'].map(p=>new URL(p,base).href);
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(shellCache);
   await cache.addAll(shell.map(url=>new Request(url,{cache:'reload'})));

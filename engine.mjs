@@ -1,4 +1,12 @@
-export const VERSION = 1;
+export const VERSION = 2;
+const supportedVersions = [1, VERSION];
+const winterPhotos = {
+  'gorrion-comun':'gorrion-comun-2', 'urraca-comun':'urraca-comun-2',
+  'jilguero-europeo':'jilguero-europeo-2', 'petirrojo-europeo':'petirrojo-europeo',
+  'carbonero-comun':'carbonero-comun-3', 'herrerillo-comun':'herrerillo-comun-2',
+  'lavandera-blanca':'lavandera-blanca', 'anade-azulon':'anade-azulon-2',
+  'garza-real':'garza-real-2', 'grulla-comun':'grulla-comun',
+};
 export const modes = ['mixto', 'visual'];
 
 export function shuffle(items, random) {
@@ -21,7 +29,7 @@ function generator(seed) {
 }
 
 export function validSpec(spec, walks) {
-  return !!spec && spec.v === VERSION && walks.some(w => w.id === spec.walk)
+  return !!spec && supportedVersions.includes(spec.v) && walks.some(w => w.id === spec.walk)
     && [7, 10].includes(spec.n) && modes.includes(spec.mode)
     && Number.isInteger(spec.seed) && spec.seed >= 0 && spec.seed <= 0xffffffff
     && typeof spec.classic === 'boolean' && (!spec.classic || spec.walk === 'navidad');
@@ -30,9 +38,9 @@ export function validSpec(spec, walks) {
 export function readChallenge(search, walks) {
   const p = new URLSearchParams(search);
   if (!p.has('p')) return null;
-  if (p.get('v') !== String(VERSION) || !/^[0-9a-z]{1,7}$/.test(p.get('s') || '')
+  if (!supportedVersions.some(v => p.get('v') === String(v)) || !/^[0-9a-z]{1,7}$/.test(p.get('s') || '')
       || !['7', '10'].includes(p.get('n')) || !['0','1'].includes(p.get('c'))) return null;
-  const spec = {v:VERSION, walk:p.get('p'), n:Number(p.get('n')), mode:p.get('m'),
+  const spec = {v:Number(p.get('v')), walk:p.get('p'), n:Number(p.get('n')), mode:p.get('m'),
     classic:p.get('c') === '1', seed:parseInt(p.get('s'), 36)};
   return validSpec(spec, walks) ? spec : null;
 }
@@ -40,7 +48,7 @@ export function readChallenge(search, walks) {
 export function challengeURL(spec, base) {
   const url = new URL(base);
   url.hash = '';
-  url.search = new URLSearchParams({v:String(VERSION), p:spec.walk, n:String(spec.n),
+  url.search = new URLSearchParams({v:String(spec.v), p:spec.walk, n:String(spec.n),
     s:spec.seed.toString(36), m:spec.mode, c:spec.classic ? '1' : '0'}).toString();
   return url.href;
 }
@@ -119,9 +127,13 @@ export function makeRounds(spec, walks, birds, media) {
     add(shuffle(bird.confusions || [],random),2);
     add(shuffle(local,random),3);
     add(shuffle([...byId.keys()],random),3);
-    const photoCount=media[id].photos.length, soundCount=media[id].sounds.length;
-    return {id, stage, prompt:selected.has(id)?'sound':'photo', choices:shuffle([id,...alternatives],random),
-      photo:Math.floor(random()*photoCount), sound:soundCount ? Math.floor(random()*soundCount) : 0};
+    const {photos, sounds}=media[id];
+    const choices=shuffle([id,...alternatives],random);
+    const drawnPhoto=Math.floor(random()*photos.length);
+    const preferred=spec.v>=2&&spec.classic
+      ? photos.findIndex(m=>m.src==='assets/media/'+winterPhotos[id]+'.webp') : -1;
+    return {id, stage, prompt:selected.has(id)?'sound':'photo', choices,
+      photo:preferred>=0 ? preferred : drawnPhoto, sound:sounds.length ? Math.floor(random()*sounds.length) : 0};
   });
 }
 
