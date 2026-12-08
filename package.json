@@ -1,0 +1,14 @@
+{
+  "name": "entre-ramas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Paseos de observación de aves para jugar y compartir.",
+  "scripts": {
+    "test": "node --test tests/engine.test.mjs tests/catalog.test.mjs",
+    "test:browser": "node tests/browser.cjs",
+    "credits": "node scripts/credits.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

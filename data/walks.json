@@ -1,0 +1,208 @@
+[
+  {
+    "id": "navidad",
+    "name": "Navidad entre encinas",
+    "habitat": "Dehesa extremeña",
+    "season": "Invierno",
+    "intro": "El camino sale de un pueblo de Extremadura, cruza una dehesa de encinas y acaba junto a una charca donde se reúnen las aves en invierno.",
+    "stages": [
+      {
+        "name": "Las últimas casas",
+        "scene": "La niebla se levanta por encima de las tejas. Un camino entre tapias y cardos sale al campo.",
+        "pool": [
+          "gorrion-comun",
+          "urraca-comun",
+          "jilguero-europeo",
+          "estornino-negro",
+          "verderon-comun",
+          "colirrojo-tizon",
+          "tortola-turca"
+        ]
+      },
+      {
+        "name": "Bajo las encinas",
+        "scene": "La hierba sigue blanca en los rincones de sombra. Entre encinas espaciadas, el camino baja hacia el agua.",
+        "pool": [
+          "petirrojo-europeo",
+          "carbonero-comun",
+          "herrerillo-comun",
+          "lavandera-blanca",
+          "mirlo-comun",
+          "pinzon-vulgar",
+          "agateador-europeo"
+        ]
+      },
+      {
+        "name": "La charca de la dehesa",
+        "scene": "Se abre un claro entre los juncos. Desde la orilla alcanzas a ver la lámina de agua y los campos del otro lado.",
+        "pool": [
+          "anade-azulon",
+          "grulla-comun",
+          "garza-real",
+          "focha-comun",
+          "gallineta-comun",
+          "cormoran-grande",
+          "milano-real"
+        ]
+      }
+    ],
+    "featured": [
+      "gorrion-comun",
+      "urraca-comun",
+      "petirrojo-europeo",
+      "carbonero-comun",
+      "herrerillo-comun",
+      "anade-azulon",
+      "grulla-comun"
+    ],
+    "extended": [
+      "gorrion-comun",
+      "urraca-comun",
+      "jilguero-europeo",
+      "petirrojo-europeo",
+      "carbonero-comun",
+      "herrerillo-comun",
+      "lavandera-blanca",
+      "anade-azulon",
+      "garza-real",
+      "grulla-comun"
+    ]
+  },
+  {
+    "id": "ribera",
+    "name": "Una mañana de ribera",
+    "habitat": "Ribera y soto",
+    "season": "Primavera",
+    "intro": "En una mañana de mayo, un sendero de la meseta sigue el río desde un viejo puente hasta un remanso abrigado por carrizos.",
+    "stages": [
+      {
+        "name": "El puente de piedra",
+        "scene": "Desde el pretil se ve una rama que asoma sobre la corriente. Por encima del puente pasan aves a distintas alturas.",
+        "pool": [
+          "lavandera-blanca",
+          "martin-pescador",
+          "avion-comun",
+          "golondrina-comun",
+          "vencejo-comun",
+          "gorrion-comun"
+        ]
+      },
+      {
+        "name": "El túnel de sauces",
+        "scene": "Los sauces dan sombra al sendero y, en los chopos de la orilla, cabe detenerse a escuchar lo que pasa entre las hojas.",
+        "pool": [
+          "mirlo-comun",
+          "carbonero-comun",
+          "herrerillo-comun",
+          "petirrojo-europeo",
+          "pito-real-iberico",
+          "agateador-europeo",
+          "pinzon-vulgar"
+        ]
+      },
+      {
+        "name": "Donde el río se ensancha",
+        "scene": "La corriente pierde fuerza. Hay barro al sol, carrizos en la orilla y suficiente agua abierta como para ver quién bucea.",
+        "pool": [
+          "garceta-comun",
+          "garza-real",
+          "gallineta-comun",
+          "zampullin-comun",
+          "focha-comun",
+          "anade-azulon",
+          "ciguena-blanca"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "campina",
+    "name": "Los caminos del trigo",
+    "habitat": "Pueblo y campiña",
+    "season": "Verano",
+    "intro": "Sales temprano por un camino de Castilla, cuando todavía hay sombra en las eras y los insectos empiezan a moverse sobre el cereal.",
+    "stages": [
+      {
+        "name": "Del alero a la era",
+        "scene": "En la última casa hay un cobertizo abierto. Desde la era se ven los tejados, los cables y el cielo por encima de ambos.",
+        "pool": [
+          "vencejo-comun",
+          "avion-comun",
+          "golondrina-comun",
+          "gorrion-comun",
+          "estornino-negro",
+          "tortola-turca"
+        ]
+      },
+      {
+        "name": "Entre los trigales",
+        "scene": "Dos hileras de árboles acompañan la pista. Los postes y los lindes de hierba ofrecen buenos puntos para detenerse a mirar.",
+        "pool": [
+          "ciguena-blanca",
+          "busardo-ratonero",
+          "milano-real",
+          "jilguero-europeo",
+          "urraca-comun",
+          "paloma-torcaz",
+          "verderon-comun"
+        ]
+      },
+      {
+        "name": "El barranco de arena",
+        "scene": "Junto a un arroyo quedan taludes desnudos, una senda de suelo blando y algunos árboles apartados del cultivo.",
+        "pool": [
+          "abejaruco-europeo",
+          "abubilla-comun",
+          "lavandera-blanca",
+          "colirrojo-tizon",
+          "mirlo-comun",
+          "martin-pescador"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bosque",
+    "name": "El bosque de las bellotas",
+    "habitat": "Robledal y pinar",
+    "season": "Otoño",
+    "intro": "En una ladera del Sistema Central, la senda se mete entre pinos maduros y robles cuyas primeras bellotas han empezado a caer.",
+    "stages": [
+      {
+        "name": "El claro de la ladera",
+        "scene": "Desde una cerca baja se ve el claro entero. El borde del bosque queda al abrigo del viento y el cielo, despejado.",
+        "pool": [
+          "busardo-ratonero",
+          "milano-real",
+          "urraca-comun",
+          "paloma-torcaz",
+          "pito-real-iberico",
+          "colirrojo-tizon"
+        ]
+      },
+      {
+        "name": "Los troncos del pinar",
+        "scene": "El camino se estrecha entre pinos altos. Unos minutos de quietud bastan para apreciar el movimiento sobre la corteza y en las copas.",
+        "pool": [
+          "pico-picapinos",
+          "agateador-europeo",
+          "trepador-azul",
+          "carbonero-comun",
+          "herrerillo-comun"
+        ]
+      },
+      {
+        "name": "Bajo los robles",
+        "scene": "El suelo cruje bajo las botas. Entre la hojarasca hay bellotas y, donde acaba el robledal, un seto cargado de frutos.",
+        "pool": [
+          "arrendajo-euroasiatico",
+          "petirrojo-europeo",
+          "pinzon-vulgar",
+          "mirlo-comun",
+          "verderon-comun",
+          "jilguero-europeo"
+        ]
+      }
+    ]
+  }
+]

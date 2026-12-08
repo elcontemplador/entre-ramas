@@ -1,0 +1,11 @@
+{
+  "species": "petirrojo-europeo",
+  "src": "assets/cover.webp",
+  "author": "euqirneto",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.inaturalist.org/photos/244360679",
+  "place": "Burgos",
+  "date": "2022-11-20",
+  "changes": "Redimensionada y convertida a WebP. El encuadre de portada se adapta a la pantalla."
+}

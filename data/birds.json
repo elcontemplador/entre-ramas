@@ -1,0 +1,632 @@
+[
+  {
+    "id": "gorrion-comun",
+    "name": "Gorrión común",
+    "scientific": "Passer domesticus",
+    "family": "Gorriones",
+    "fieldmark": "La coronilla gris y el babero oscuro suelen delatar al macho adulto. A la hembra la reconocerás por la ceja pálida sobre el ojo.",
+    "hints": [
+      "Es habitual verlo dar saltitos entre las mesas de una terraza o al pie de un granero.",
+      "Tiene el pico corto y grueso y luce rayas oscuras sobre el lomo pardo."
+    ],
+    "soundHint": "Un grupo reunido en un seto encadena llamadas breves y distintas unas de otras.",
+    "guide": "https://seo.org/ave/gorrion-comun/",
+    "confusions": [
+      "pinzon-vulgar",
+      "verderon-comun",
+      "colirrojo-tizon"
+    ]
+  },
+  {
+    "id": "petirrojo-europeo",
+    "name": "Petirrojo europeo",
+    "scientific": "Erithacus rubecula",
+    "family": "Papamoscas y afines",
+    "fieldmark": "Tanto el macho como la hembra adultos llevan el mismo parche naranja desde la cara hasta el pecho.",
+    "hints": [
+      "Suele esperar en una rama baja y bajar al suelo a buscar pequeños invertebrados.",
+      "En el adulto, el naranja cubre la cara y el pecho en una sola mancha."
+    ],
+    "soundHint": "Puede cantar también en invierno. Su reclamo seco y entrecortado suena muy distinto de su canto.",
+    "guide": "https://seo.org/ave/petirrojo-europeo/",
+    "confusions": [
+      "colirrojo-tizon",
+      "pinzon-vulgar",
+      "mirlo-comun"
+    ]
+  },
+  {
+    "id": "carbonero-comun",
+    "name": "Carbonero común",
+    "scientific": "Parus major",
+    "family": "Carboneros y herrerillos",
+    "fieldmark": "La franja oscura que baja desde el cuello destaca sobre la barriga amarilla y suele ser más ancha en el macho.",
+    "hints": [
+      "Busca orugas entre las hojas y aprovecha huecos de los árboles para criar.",
+      "Las mejillas son claras y la coronilla negra. Por el centro del pecho le baja una raya oscura."
+    ],
+    "soundHint": "A menudo repite dos o tres notas que suenan casi mecánicas. También tiene reclamos muy diferentes.",
+    "guide": "https://seo.org/ave/carbonero-comun/",
+    "confusions": [
+      "herrerillo-comun",
+      "trepador-azul",
+      "verderon-comun"
+    ]
+  },
+  {
+    "id": "herrerillo-comun",
+    "name": "Herrerillo común",
+    "scientific": "Cyanistes caeruleus",
+    "family": "Carboneros y herrerillos",
+    "fieldmark": "Fíjate en el pequeño gorro azul, enmarcado en blanco, cuando se cuelga de la punta de una rama.",
+    "hints": [
+      "Es diminuto. Puede quedar boca abajo mientras revisa las ramitas más finas.",
+      "En un adulto verás la barriga amarilla y, bien separadas, las mejillas blancas y la coronilla azul."
+    ],
+    "soundHint": "Entre sus muchas voces hay series agudas que rematan en un trino rápido.",
+    "guide": "https://seo.org/ave/herrerillo-comun/",
+    "confusions": [
+      "carbonero-comun",
+      "trepador-azul",
+      "pinzon-vulgar"
+    ]
+  },
+  {
+    "id": "urraca-comun",
+    "name": "Urraca común",
+    "scientific": "Pica pica",
+    "family": "Córvidos",
+    "fieldmark": "Con buena luz, el negro de la cola y de las alas devuelve brillos verdes y azulados.",
+    "hints": [
+      "Se mueve entre cercas, campos con árboles y parques. Suele posarse en lugares bien visibles.",
+      "Su larguísima cola oscura sobresale detrás de un cuerpo con grandes zonas blancas y negras."
+    ],
+    "soundHint": "Su voz de alarma suele formar una ráfaga áspera, como una carraca.",
+    "guide": "https://seo.org/ave/urraca-comun/",
+    "confusions": [
+      "arrendajo-euroasiatico",
+      "estornino-negro",
+      "paloma-torcaz"
+    ]
+  },
+  {
+    "id": "anade-azulon",
+    "name": "Ánade azulón",
+    "scientific": "Anas platyrhynchos",
+    "family": "Patos",
+    "fieldmark": "La hembra parda y el macho comparten una franja azul violácea en el ala, visible cuando la abren.",
+    "hints": [
+      "Para alcanzar comida bajo el agua puede inclinarse hasta dejar la cola apuntando al cielo.",
+      "En plumaje de cría, el macho tiene cabeza verde brillante, collar blanco y pecho castaño."
+    ],
+    "soundHint": "El conocido graznido de pato, fuerte al comienzo y cada vez más suave, es característico de la hembra.",
+    "guide": "https://seo.org/ave/anade-azulon/",
+    "confusions": [
+      "focha-comun",
+      "gallineta-comun",
+      "zampullin-comun"
+    ]
+  },
+  {
+    "id": "grulla-comun",
+    "name": "Grulla común",
+    "scientific": "Grus grus",
+    "family": "Grullas",
+    "fieldmark": "Cuando cruza el cielo, las patas asoman por detrás y el cuello va extendido delante de las alas.",
+    "hints": [
+      "En invierno puede pasar el día buscando alimento en dehesas y reunirse al anochecer cerca del agua.",
+      "Es alta y gris. Sus bandos dibujan hileras o uves y se oyen desde lejos."
+    ],
+    "soundHint": "Las llamadas de varias aves en vuelo se superponen como trompetas lejanas.",
+    "guide": "https://seo.org/ave/grulla-comun/",
+    "confusions": [
+      "ciguena-blanca",
+      "garza-real",
+      "cormoran-grande"
+    ]
+  },
+  {
+    "id": "lavandera-blanca",
+    "name": "Lavandera blanca",
+    "scientific": "Motacilla alba",
+    "family": "Lavanderas y bisbitas",
+    "fieldmark": "Mientras corre y se detiene, su cola larga sigue subiendo y bajando.",
+    "hints": [
+      "Busca insectos a pie por la orilla, por un camino despejado o incluso por una acera.",
+      "Viste de gris, blanco y negro. La cola, fina y larga, parece llevar su propio compás."
+    ],
+    "soundHint": "Al levantar el vuelo suele soltar una llamada aguda y corta de dos notas.",
+    "guide": "https://seo.org/ave/lavandera-blanca/",
+    "confusions": [
+      "colirrojo-tizon",
+      "gorrion-comun",
+      "petirrojo-europeo"
+    ]
+  },
+  {
+    "id": "jilguero-europeo",
+    "name": "Jilguero europeo",
+    "scientific": "Carduelis carduelis",
+    "family": "Pinzones y jilgueros",
+    "fieldmark": "Los jóvenes aún carecen de la máscara roja de los adultos, pero la banda amarilla del ala ya los delata.",
+    "hints": [
+      "Con su pico afilado saca semillas de las cabezuelas secas de los cardos.",
+      "En cada ala negra luce una banda de amarillo vivo. El adulto tiene además la cara roja."
+    ],
+    "soundHint": "Unos tintineos breves pueden anunciar el paso de un grupito antes de que se vea.",
+    "guide": "https://seo.org/ave/jilguero-europeo/",
+    "confusions": [
+      "verderon-comun",
+      "pinzon-vulgar",
+      "herrerillo-comun"
+    ]
+  },
+  {
+    "id": "garza-real",
+    "name": "Garza real",
+    "scientific": "Ardea cinerea",
+    "family": "Garzas",
+    "fieldmark": "Al despegar recoge el cuello en una ese y deja las largas patas tendidas hacia atrás.",
+    "hints": [
+      "Puede esperar inmóvil en agua somera y lanzar de pronto el pico contra un pez.",
+      "Su silueta es alta y gris. El adulto tiene la cabeza clara con una franja negra que pasa junto al ojo."
+    ],
+    "soundHint": "Entre sus llamadas hay un graznido áspero que a veces se oye al pasar un ejemplar.",
+    "guide": "https://seo.org/ave/garza-real/",
+    "confusions": [
+      "grulla-comun",
+      "garceta-comun",
+      "ciguena-blanca"
+    ]
+  },
+  {
+    "id": "mirlo-comun",
+    "name": "Mirlo común",
+    "scientific": "Turdus merula",
+    "family": "Mirlos y zorzales",
+    "fieldmark": "Una hembra parda y un macho negro pueden formar pareja. Los dos avanzan a saltos entre la hojarasca.",
+    "hints": [
+      "Se detiene en el césped con la cabeza ladeada y vuelve a dar saltos en busca de alimento.",
+      "El macho adulto es oscuro y tiene el pico anaranjado. La hembra es parda y tiene la cola igualmente larga."
+    ],
+    "soundHint": "Al amanecer o al caer la tarde, sus frases aflautadas dejan pequeñas pausas entre estrofas.",
+    "guide": "https://seo.org/ave/mirlo-comun/",
+    "confusions": [
+      "estornino-negro",
+      "colirrojo-tizon",
+      "petirrojo-europeo"
+    ]
+  },
+  {
+    "id": "verderon-comun",
+    "name": "Verderón común",
+    "scientific": "Chloris chloris",
+    "family": "Pinzones y jilgueros",
+    "fieldmark": "El amarillo se concentra en el borde del ala y a los lados de la cola, incluso en las hembras, más apagadas.",
+    "hints": [
+      "Su pico ancho le permite abrir semillas que encuentra en arbolado, linderos y jardines.",
+      "Tiene una cabeza maciza y el plumaje verdoso con toques amarillos que relucen al volar."
+    ],
+    "guide": "https://seo.org/ave/verderon-comun/",
+    "confusions": [
+      "jilguero-europeo",
+      "pinzon-vulgar",
+      "gorrion-comun"
+    ]
+  },
+  {
+    "id": "pinzon-vulgar",
+    "name": "Pinzón vulgar",
+    "scientific": "Fringilla coelebs",
+    "family": "Pinzones y jilgueros",
+    "fieldmark": "Las bandas blancas del ala ayudan con los dos sexos, aunque el pecho del macho sea rosado y el de la hembra, pardo.",
+    "hints": [
+      "A menudo recoge semillas caminando por el suelo bajo los árboles.",
+      "Dos marcas blancas destacan sobre cada ala oscura. En el macho adulto, la cabeza combina gris azulado y tonos rosados."
+    ],
+    "guide": "https://seo.org/ave/pinzon-vulgar/",
+    "confusions": [
+      "verderon-comun",
+      "jilguero-europeo",
+      "gorrion-comun"
+    ]
+  },
+  {
+    "id": "estornino-negro",
+    "name": "Estornino negro",
+    "scientific": "Sturnus unicolor",
+    "family": "Estorninos",
+    "fieldmark": "Observa sus pasos rápidos y el pico puntiagudo cuando el grupo baja de las antenas a buscar comida.",
+    "hints": [
+      "Un bando puede reunirse en un tejado y bajar después a caminar por un prado.",
+      "El adulto luce plumas oscuras con reflejos metálicos, cola corta y pico fino que amarillea en primavera."
+    ],
+    "guide": "https://seo.org/ave/estornino-negro/",
+    "confusions": [
+      "mirlo-comun",
+      "urraca-comun",
+      "gorrion-comun"
+    ]
+  },
+  {
+    "id": "ciguena-blanca",
+    "name": "Cigüeña blanca",
+    "scientific": "Ciconia ciconia",
+    "family": "Cigüeñas",
+    "fieldmark": "La silueta cambia al posar las alas. El negro se reúne en la parte trasera del cuerpo y suele tapar la corta cola.",
+    "hints": [
+      "Su gran nido de ramas puede ocupar la parte más alta de un edificio del pueblo.",
+      "Planea con cuello y patas estirados, y al abrir las alas aparecen grandes zonas negras sobre el blanco."
+    ],
+    "soundHint": "En el nido puede hacer repiquetear las dos partes del pico. A ese sonido se le llama crotoreo.",
+    "guide": "https://seo.org/ave/ciguena-blanca/",
+    "confusions": [
+      "grulla-comun",
+      "garza-real",
+      "garceta-comun"
+    ]
+  },
+  {
+    "id": "paloma-torcaz",
+    "name": "Paloma torcaz",
+    "scientific": "Columba palumbus",
+    "family": "Palomas y tórtolas",
+    "fieldmark": "La franja blanca del ala se reconoce en pleno vuelo, incluso en jóvenes que aún no tienen la mancha blanca del cuello.",
+    "hints": [
+      "Se alimenta tanto en un campo abierto como bajo los árboles de un parque.",
+      "Es una paloma grande. Al batir las alas grises deja ver una banda blanca en cada una."
+    ],
+    "guide": "https://seo.org/ave/paloma-torcaz/",
+    "confusions": [
+      "tortola-turca",
+      "arrendajo-euroasiatico",
+      "urraca-comun"
+    ]
+  },
+  {
+    "id": "tortola-turca",
+    "name": "Tórtola turca",
+    "scientific": "Streptopelia decaocto",
+    "family": "Palomas y tórtolas",
+    "fieldmark": "La media luna negra se ve por detrás del cuello del adulto y deja libre la garganta. En los jóvenes todavía falta.",
+    "hints": [
+      "En pueblos y jardines suele posarse en cables, antenas o ramas despejadas.",
+      "Es esbelta y pálida, de un tono beige bastante uniforme. El adulto tiene medio collar negro."
+    ],
+    "soundHint": "Su arrullo habitual tiene tres golpes de voz, con el central más marcado.",
+    "guide": "https://seo.org/ave/tortola-turca/",
+    "confusions": [
+      "paloma-torcaz",
+      "pinzon-vulgar",
+      "estornino-negro"
+    ]
+  },
+  {
+    "id": "colirrojo-tizon",
+    "name": "Colirrojo tizón",
+    "scientific": "Phoenicurus ochruros",
+    "family": "Papamoscas y afines",
+    "fieldmark": "Observa la sacudida de la cola rojiza al aterrizar en una tapia. Tanto machos como hembras tienen ese destello de color.",
+    "hints": [
+      "Le sirven de posadero una roca al sol, la cumbrera de un tejado o un muro junto al camino.",
+      "Con el cuerpo grisáceo u oscuro, el naranja de la cola destaca cada vez que la mueve."
+    ],
+    "guide": "https://seo.org/ave/colirrojo-tizon/",
+    "confusions": [
+      "petirrojo-europeo",
+      "gorrion-comun",
+      "lavandera-blanca"
+    ]
+  },
+  {
+    "id": "abubilla-comun",
+    "name": "Abubilla común",
+    "scientific": "Upupa epops",
+    "family": "Abubillas",
+    "fieldmark": "Cuando aterriza, a veces despliega un abanico de puntas negras sobre la cabeza y vuelve a plegarlo en un instante.",
+    "hints": [
+      "Camina por el suelo y explora la tierra con un pico fino que se curva hacia abajo.",
+      "Las alas llevan anchas rayas blancas y negras. En la cabeza tiene una cresta que puede abrir como un abanico."
+    ],
+    "soundHint": "Su llamada más conocida repite una misma nota grave varias veces, con una pausa entre series.",
+    "guide": "https://seo.org/ave/abubilla-comun/",
+    "confusions": [
+      "abejaruco-europeo",
+      "pito-real-iberico",
+      "arrendajo-euroasiatico"
+    ]
+  },
+  {
+    "id": "abejaruco-europeo",
+    "name": "Abejaruco europeo",
+    "scientific": "Merops apiaster",
+    "family": "Abejarucos",
+    "fieldmark": "Las plumas del centro de la cola sobresalen en el adulto y acentúan su silueta alargada cuando sale a cazar insectos.",
+    "hints": [
+      "Puede esperar en un cable y lanzarse para atrapar un insecto en pleno vuelo.",
+      "Un antifaz negro enmarca el ojo y la garganta amarilla queda sobre un pecho azul verdoso."
+    ],
+    "guide": "https://seo.org/ave/abejaruco-europeo/",
+    "confusions": [
+      "martin-pescador",
+      "abubilla-comun",
+      "golondrina-comun"
+    ]
+  },
+  {
+    "id": "golondrina-comun",
+    "name": "Golondrina común",
+    "scientific": "Hirundo rustica",
+    "family": "Golondrinas y aviones",
+    "fieldmark": "En los adultos, los extremos de la cola se alargan en dos finas puntas que se separan cuando gira.",
+    "hints": [
+      "Atrapa insectos volando cerca de prados, ganado o láminas de agua.",
+      "Mira la garganta rojiza y la cola profundamente ahorquillada. El adulto puede lucir dos largas puntas."
+    ],
+    "guide": "https://seo.org/ave/golondrina-comun/",
+    "confusions": [
+      "avion-comun",
+      "vencejo-comun",
+      "abejaruco-europeo"
+    ]
+  },
+  {
+    "id": "vencejo-comun",
+    "name": "Vencejo común",
+    "scientific": "Apus apus",
+    "family": "Vencejos",
+    "fieldmark": "Al pasar bajo un alero dibuja una media luna con las alas. El cuerpo apenas sobresale entre ellas.",
+    "hints": [
+      "Caza y pasa buena parte de su vida en el aire. En verano suele rodear los tejados en grupos ruidosos.",
+      "Vuela con largas alas oscuras curvadas hacia atrás y una cola corta con forma de horquilla."
+    ],
+    "soundHint": "Los grupos lanzan chillidos penetrantes en sus carreras alrededor de los edificios.",
+    "guide": "https://seo.org/ave/vencejo-comun/",
+    "confusions": [
+      "golondrina-comun",
+      "avion-comun",
+      "estornino-negro"
+    ]
+  },
+  {
+    "id": "avion-comun",
+    "name": "Avión común occidental",
+    "scientific": "Delichon urbicum",
+    "family": "Golondrinas y aviones",
+    "fieldmark": "El blanco de la rabadilla, justo por encima de la cola, salta a la vista cuando el ave gira para entrar bajo un alero.",
+    "hints": [
+      "Varias parejas pueden construir una hilera de nidos de barro casi cerrados bajo la misma cornisa.",
+      "Es pequeño, de barriga blanca y cola corta con una horquilla discreta. En la espalda destaca un parche blanco."
+    ],
+    "guide": "https://seo.org/ave/avion-comun-occidental/",
+    "confusions": [
+      "golondrina-comun",
+      "vencejo-comun",
+      "lavandera-blanca"
+    ]
+  },
+  {
+    "id": "focha-comun",
+    "name": "Focha común",
+    "scientific": "Fulica atra",
+    "family": "Fochas y gallinetas",
+    "fieldmark": "Si sale del agua, se ven dedos con lóbulos a los lados, como pequeñas palas independientes.",
+    "hints": [
+      "Nada por aguas tranquilas y puede sumergirse para alcanzar la vegetación del fondo.",
+      "En el adulto, el pico blanco se prolonga en una placa blanca sobre la frente oscura."
+    ],
+    "guide": "https://seo.org/ave/focha-comun/",
+    "confusions": [
+      "gallineta-comun",
+      "zampullin-comun",
+      "anade-azulon"
+    ]
+  },
+  {
+    "id": "zampullin-comun",
+    "name": "Zampullín común",
+    "scientific": "Tachybaptus ruficollis",
+    "family": "Somormujos y zampullines",
+    "fieldmark": "Suele parecer una bolita que flota muy baja. Desaparece bajo el agua y puede salir unos metros más allá.",
+    "hints": [
+      "Se sumerge de golpe en charcas y remansos. Su diminuta cola apenas se aprecia.",
+      "Es compacto, de cuello y pico cortos. En plumaje de cría muestra mejillas castañas y una manchita clara en la base del pico."
+    ],
+    "guide": "https://seo.org/ave/zampullin-comun/",
+    "confusions": [
+      "focha-comun",
+      "gallineta-comun",
+      "cormoran-grande"
+    ]
+  },
+  {
+    "id": "gallineta-comun",
+    "name": "Gallineta común",
+    "scientific": "Gallinula chloropus",
+    "family": "Fochas y gallinetas",
+    "fieldmark": "Si se aleja hacia los juncos, levanta la cola a pequeños golpes y asoman dos manchas blancas debajo.",
+    "hints": [
+      "Camina sobre el fango con dedos muy largos y se mueve con soltura entre los tallos de la orilla.",
+      "En el adulto, el pico rojo termina en amarillo. En el flanco oscuro lleva una línea blanca discontinua."
+    ],
+    "guide": "https://seo.org/ave/gallineta-comun/",
+    "confusions": [
+      "focha-comun",
+      "zampullin-comun",
+      "anade-azulon"
+    ]
+  },
+  {
+    "id": "cormoran-grande",
+    "name": "Cormorán grande",
+    "scientific": "Phalacrocorax carbo",
+    "family": "Cormoranes",
+    "fieldmark": "Su pico termina en un pequeño gancho que le ayuda a sujetar peces resbaladizos.",
+    "hints": [
+      "Se zambulle a pescar y a menudo descansa al descubierto, con las alas abiertas.",
+      "Tiene cuerpo y cuello oscuros y alargados. Al nadar lleva gran parte del cuerpo sumergida."
+    ],
+    "guide": "https://seo.org/ave/cormoran-grande/",
+    "confusions": [
+      "garza-real",
+      "zampullin-comun",
+      "grulla-comun"
+    ]
+  },
+  {
+    "id": "garceta-comun",
+    "name": "Garceta común",
+    "scientific": "Egretta garzetta",
+    "family": "Garzas",
+    "fieldmark": "En primavera, en la nuca del adulto pueden ondear dos plumas finísimas cuando está pescando.",
+    "hints": [
+      "Acecha presas pequeñas caminando por aguas someras y a veces remueve el fondo con un pie.",
+      "Es una garza blanca y esbelta con pico negro y fino. El amarillo de los pies contrasta con las patas."
+    ],
+    "guide": "https://seo.org/ave/garceta-comun/",
+    "confusions": [
+      "garza-real",
+      "ciguena-blanca",
+      "grulla-comun"
+    ]
+  },
+  {
+    "id": "martin-pescador",
+    "name": "Martín pescador común",
+    "scientific": "Alcedo atthis",
+    "family": "Martines pescadores",
+    "fieldmark": "A ras de agua, el azul del dorso suele ser lo último que ves cuando desaparece río abajo.",
+    "hints": [
+      "Pasa de una rama baja a una zambullida rápida para capturar un pez.",
+      "En un cuerpo pequeño y compacto destacan un pico enorme y recto, dorso azul brillante y pecho anaranjado."
+    ],
+    "guide": "https://seo.org/ave/martin-pescador-comun/",
+    "confusions": [
+      "abejaruco-europeo",
+      "lavandera-blanca",
+      "trepador-azul"
+    ]
+  },
+  {
+    "id": "pito-real-iberico",
+    "name": "Pito ibérico",
+    "scientific": "Picus sharpei",
+    "family": "Pájaros carpinteros",
+    "fieldmark": "A este carpintero de dorso verde puedes descubrirlo en el suelo, buscando hormigas entre la hierba.",
+    "hints": [
+      "Frecuenta arboledas con claros y se alimenta a menudo en el suelo, además de subir a los troncos.",
+      "Su plumaje es verdoso y en lo alto de la cabeza lleva una zona roja muy visible."
+    ],
+    "soundHint": "Su voz tiene el ritmo de una breve carcajada o un relincho que atraviesa la arboleda.",
+    "guide": "https://seo.org/ave/pito-iberico/",
+    "confusions": [
+      "pico-picapinos",
+      "abubilla-comun",
+      "arrendajo-euroasiatico"
+    ]
+  },
+  {
+    "id": "trepador-azul",
+    "name": "Trepador azul",
+    "scientific": "Sitta europaea",
+    "family": "Trepadores",
+    "fieldmark": "Puede recorrer el tronco hacia abajo cabeza por delante, con el pico apuntando al suelo.",
+    "hints": [
+      "Explora troncos gruesos y ramas, cambiando de dirección sin perder el agarre.",
+      "Una raya oscura cruza el ojo entre el lomo gris azulado y el vientre cálido, de tono ocre."
+    ],
+    "guide": "https://seo.org/ave/trepador-azul/",
+    "confusions": [
+      "agateador-europeo",
+      "carbonero-comun",
+      "herrerillo-comun"
+    ]
+  },
+  {
+    "id": "agateador-europeo",
+    "name": "Agateador europeo",
+    "scientific": "Certhia brachydactyla",
+    "family": "Agateadores",
+    "fieldmark": "El dibujo pardo del dorso lo oculta sobre la corteza mientras sube apoyándose en la cola.",
+    "hints": [
+      "Suele aterrizar abajo en un árbol y ascender alrededor del tronco antes de pasar al siguiente.",
+      "Es diminuto, de vientre claro y con un pico fino y curvado que cabe en las grietas de la corteza."
+    ],
+    "guide": "https://seo.org/ave/agateador-europeo/",
+    "confusions": [
+      "trepador-azul",
+      "pico-picapinos",
+      "herrerillo-comun"
+    ]
+  },
+  {
+    "id": "arrendajo-euroasiatico",
+    "name": "Arrendajo euroasiático",
+    "scientific": "Garrulus glandarius",
+    "family": "Córvidos",
+    "fieldmark": "El pequeño panel azul del ala tiene finas barras negras. Cuando se aleja también puede verse un destello blanco en la rabadilla.",
+    "hints": [
+      "Esconde bellotas para comerlas después. Algunas de las que quedan enterradas llegan a germinar.",
+      "El cuerpo es pardo rosado y en el ala tiene un parche azul barrado que se distingue incluso cuando está posado."
+    ],
+    "guide": "https://seo.org/ave/arrendajo-euroasiatico/",
+    "confusions": [
+      "urraca-comun",
+      "paloma-torcaz",
+      "pito-real-iberico"
+    ]
+  },
+  {
+    "id": "pico-picapinos",
+    "name": "Pico picapinos",
+    "scientific": "Dendrocopos major",
+    "family": "Pájaros carpinteros",
+    "fieldmark": "El macho adulto lleva una pequeña marca roja en la nuca. La hembra tiene esa zona negra y, en los jóvenes, el rojo ocupa lo alto de la cabeza.",
+    "hints": [
+      "Se sujeta al tronco ayudándose con la cola y en primavera puede tamborilear sobre madera resonante.",
+      "Su espalda es blanca y negra, con grandes parches blancos en los hombros y rojo debajo de la cola."
+    ],
+    "soundHint": "El tamborileo es una sucesión de golpes de pico, distinta de su breve llamada vocal.",
+    "guide": "https://seo.org/ave/pico-picapinos/",
+    "confusions": [
+      "pito-real-iberico",
+      "trepador-azul",
+      "agateador-europeo"
+    ]
+  },
+  {
+    "id": "milano-real",
+    "name": "Milano real",
+    "scientific": "Milvus milvus",
+    "family": "Águilas, milanos y busardos",
+    "fieldmark": "Al planear va girando su larga cola rojiza como un timón. Al abrirla mucho, la horquilla puede quedar disimulada.",
+    "hints": [
+      "Patrulla despacio sobre campos abiertos, corrigiendo continuamente el rumbo.",
+      "Tiene las alas largas y una cola rojiza con una horquilla profunda."
+    ],
+    "guide": "https://seo.org/ave/milano-real/",
+    "confusions": [
+      "busardo-ratonero",
+      "ciguena-blanca",
+      "grulla-comun"
+    ]
+  },
+  {
+    "id": "busardo-ratonero",
+    "name": "Busardo ratonero",
+    "scientific": "Buteo buteo",
+    "family": "Águilas, milanos y busardos",
+    "fieldmark": "Los hay muy claros y muy oscuros. Fíjate en las alas anchas y en la cola corta y redondeada al planear.",
+    "hints": [
+      "Puede pasar un buen rato en un poste al borde de un prado, pendiente de lo que se mueve en el suelo.",
+      "Visto desde abajo es una rapaz robusta de alas anchas y cola corta desplegada en abanico."
+    ],
+    "soundHint": "Su llamada larga en vuelo puede recordar a un maullido.",
+    "guide": "https://seo.org/ave/busardo-ratonero/",
+    "confusions": [
+      "milano-real",
+      "cormoran-grande",
+      "grulla-comun"
+    ]
+  }
+]

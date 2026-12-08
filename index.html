@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#183c30">
+  <meta name="description" content="Sal a reconocer aves ibéricas por sus fotos, sus voces y sus pistas. Cuatro paseos para jugar y compartir.">
+  <title>Entre ramas · Paseos para reconocer aves</title>
+  <link rel="icon" type="image/png" href="./assets/icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <header class="mast"><div class="shell mast-inner">
+    <a class="brand" href="#paseos" aria-label="Entre ramas, ir a los paseos"><span class="brand-mark" aria-hidden="true"><i></i><b></b></span>Entre <i>ramas</i></a>
+    <nav aria-label="Navegación principal"><a href="#paseos" data-section="paseos">Paseos</a><a href="#cuaderno" data-section="cuaderno">Mi cuaderno</a><a href="#creditos" data-section="creditos">Créditos</a></nav>
+  </div></header>
+  <main id="main" class="shell" tabindex="-1"><div class="loading" role="status">Abriendo el cuaderno…</div></main>
+  <noscript><p class="shell">Activa JavaScript para comenzar un paseo.</p></noscript>
+  <footer class="foot shell"><div class="foot-inner"><span>Hecho por <a href="https://fernandonieto.es">Fernando Nieto Lobato</a> con Codex.</span><div><button type="button" data-action="dedication">La dedicatoria</button><button type="button" data-action="help">Cómo jugar</button></div></div></footer>
+  <dialog id="modal" aria-labelledby="modal-heading"><div id="modal-body"></div><button type="button" class="button secondary modal-close" data-action="close">Cerrar</button></dialog>
+  <div id="live" class="sr" role="status" aria-live="polite"></div>
+</body></html>
